@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>James Layton</title>
+<meta name="description" content="James Layton — composer, musician, visual artist. Oslo, Norway.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,300&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+<script src="main.js" defer></script>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">James Layton</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#listen">Listen</a><a href="#calendar">Calendar</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero">
+    <div>
+      <div class="label">Bergen/Oslo, NO</div>
+      <h1>James<br>Layton</h1>
+      <p class="roles"><span>Composer</span><span>Producer</span><span>Researcher</span></p>
+      <p class="statement">I have come to realise my work is about cycles, or at least being stuck in a cycle. With each repetition, you may notice something new; other times, you may choose not to. It is the framing of these cycles that interests me.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">Work</a>
+        <a class="btn" href="#listen">Listen</a>
+        <a class="btn" href="#calendar">Calendar</a>
+        <a class="btn" href="#cv">CV</a>
+      </div>
+    </div>
+    <aside class="hero-up" aria-label="Upcoming events">
+      <span class="label">Upcoming</span>
+      <ul id="heroUp"></ul>
+    </aside>
+  </section>
+
+  <!-- § 01 ABOUT -->
+  <section class="block" id="about">
+    <div class="sec-head"><div><h2>About</h2></div><p></p></div>
+    <div class="about">
+      <figure class="portrait">
+        <img src="jameslayton_headshot_jpg.jpg" alt="Portrait of James Layton" width="720" height="1080" loading="lazy">
+        <figcaption class="label">Photo by Sam Walton</figcaption>
+      </figure>
+      <div class="bio-wrap">
+        <div class="bio-switch" id="bioSwitch" role="group" aria-label="Biography length">
+          <button type="button" data-len="long" aria-pressed="false">Long</button><span aria-hidden="true">—</span><button type="button" data-len="medium" aria-pressed="true">Medium</button><span aria-hidden="true">—</span><button type="button" data-len="short" aria-pressed="false">Short</button>
+        </div>
+        <div class="bio" id="bio"></div>
+        <p class="bio-meta" id="bioMeta"></p>
+      </div>
+    </div>
+    <div class="videos" id="videos">
+      <span class="label">Video</span>
+      <div class="v-grid" id="vGrid"></div>
+    </div>
+    <div class="press" id="press">
+      <button class="p-btn" type="button" aria-expanded="false" aria-controls="press-body">
+        <span class="p-label">Press</span><span class="p-count" id="pressCount"></span><span class="w-tog" aria-hidden="true">+</span>
+      </button>
+      <div class="p-body" id="press-body" hidden><ul class="quotes" id="quotes"></ul></div>
+    </div>
+  </section>
+
+  <!-- § 02 WORK -->
+  <section class="block" id="work">
+    <div class="sec-head"><div><h2>Work</h2></div>
+      </div>
+    <div class="group">
+      <div class="sub"><h3>In progress</h3><span class="count" id="progCount"></span></div>
+      <ul class="works" id="progList"></ul>
+    </div>
+    <div class="group">
+      <div class="sub"><h3>Selected works</h3><span class="count" id="doneCount"></span></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter selected works"></div>
+      <ul class="works" id="doneList"></ul>
+    </div>
+  </section>
+
+  <!-- § 03 LISTEN -->
+  <section class="block" id="listen">
+    <div class="sec-head"><div><h2>Listen</h2></div>
+      <p>Selected discography. More recordings on <a href="https://soundcloud.com/james-layton-uk" target="_blank" rel="noopener">SoundCloud ↗</a></p></div>
+    <div class="discs" id="discs"></div>
+  </section>
+
+  <!-- § 04 CALENDAR -->
+  <section class="block" id="calendar">
+    <div class="sec-head"><div><h2>Calendar</h2></div>
+      <p>Premieres are marked <span class="fp">FP</span></p></div>
+    <div class="sub"><h3>Upcoming</h3></div>
+    <div class="upcoming" id="upcoming"></div>
+    <div class="sub"><h3>Past</h3></div>
+    <div class="years" id="years"></div>
+    <button class="btn toggle-more" id="readMore" type="button" aria-expanded="false">Read more</button>
+  </section>
+
+  <!-- 05 CV -->
+  <section class="block" id="cv">
+    <div class="sec-head"><div><h2>CV</h2></div><p></p></div>
+    <div id="cvPdf"></div>
+    <div class="cv-groups" id="cvGroups"></div>
+  </section>
+</main>
+
+<footer class="wrap" id="contact">
+  <div class="contact">
+    <span class="label">Contact</span>
+    <p class="contact-text">I am always open to new artistic projects, commissions, and/or research collaborations. I am currently self-publishing my works. If you are interested in performing my music, or would like to view scores, I am happy to provide digital scores and parts on request. Some of my works are also available online via BabelScores. Please feel free to contact me via the email below. </p>
+    <div class="row">
+      <span class="email" id="email">james-layton [at] outlook [dot] com</span>
+      <button class="btn" id="copy" type="button">Copy address</button>
+    </div>
+  </div>
+  <span class="label">© <span id="yr">2026</span> James Layton</span>
+</footer>
+
+
+
+</body>
+</html>

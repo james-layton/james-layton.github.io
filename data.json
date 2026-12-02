@@ -1,0 +1,2112 @@
+{
+ "about": {
+  "long": [
+   "James Layton is a British artist and producer based in Norway. He is interested in the use of minimal and found materials that slowly unfold through patterns, permutations, and repetition. His creative output includes opera, orchestral, choral, and chamber works, alongside works for dance, theatre, multi-media installations, and electronic music created with analogue technology. This work is informed by his interest in visual art, photography, and cinema.",
+   "His work has been performed around Europe by musicians and ensembles such as Oslo-filharmonien (NO), Rei Nakamura (DE), NEKO3 (DK), Cikada (NO), Orkest de Ereprijs (NE), EnsembleSpectrum (SK), Robert Fleitz (FI/US), EMO Ensemble (FI), Stephen Upshaw (US/UK), Ostravská Banda (CZ) and ONO - Ostrava New Orchestra (CZ), and has featured at festivals such as Time of Music (2026), Ung Nordisk Musik (2026/25), Ostrava Days New Music (2025/19), INN:PUST (2025), Ultima Festivalen (2024), Music We'd Like to Hear (2024), Festspillene i Bergen (2024), and NODO/New Opera Days Ostrava (2022).",
+   "In 2026, he represented Norway at the Ung Nordisk Musikk 80th anniversary festival in Copenhagen and was awarded a residency with the Copenhagen-based group NEKO3. This culminated in the creation of the work, <i>the end is in the beginning and yet you go on</i>, a semi-staged theatrical table-top work for two performers, interactive light rig and electronics. Following in the Beckettian tradition, two individuals are found surrounded in a tapestry of mechanical noise and fragmented muzak, punctuated by sharp vintage/retro technologies, echoing the themes of Lost Futures and Hauntology in the writings of Mark Fisher. He also represented Norway at the 2025 edition in Helsinki, where his choral piece <i>veering slowly, losing identity</i> (2023) was performed by EMO ensemble (FI).",
+   "He has an ongoing solo project exploring the creation of experimental audio-visual works with the use of Java-based program Processing. These solo live sets, such as <i>Agree to Proceed</i> (2025) and <i>Sketch Book</i> (2026), deal with topics including generative AI, vibe-coding, and Cory Doctorow's concept of Enshittification.",
+   "In 2025, James collaborated with the multi-media pianist Rei Nakamura, creating the work <i>having never known the piano</i> for solo piano and sampler; a work that explores Glenn Gould's seminal recordings of the music of Bach. This piece has gone on to be performed at multiple festivals, including at the bottom of the Hlubina mine shaft at the Lower Vítkovice Area in Ostrava (CZ) by the Canadian pianist Jenn Mong.",
+   "James has a long and valued relationship with the Ostrava Center for New Music (CZ). In 2021, he was commissioned by Petr Kotik to write for the 2022 edition of New Opera Days Ostrava, resulting in <i>Saudade</i>, a chamber opera in seven stills, created with writer and long-term collaborator, Jack Burnham. <i>Saudade</i> received its premiere at The Antonín Dvořák Theatre, performed by singers Markéta Schaffartzik (soprano) and Vojtěch Šembera (baritone), dancer Patryk Zamojski, and the Ostravská banda, conducted by Bruno Ferrandis.",
+   "James has also contributed work to Ondrej Veselý's Concentrated Voices - 'an international project dedicated to the creation and performance of new music for guitar.' Bringing together composers from different generations, aesthetics and cultural backgrounds, this project questions, what happens when a single instrument becomes a FILTER for radically different compositional languages?'. This expansive catalogue of works commissioned by Veselý also includes the music of Bernhard Lang, Klaus Lang, Snežana Nešić, Liisa Hirsch, Alvin Curran, and Marc Sabat (to name a few). James's piece <i>after calder</i> for solo guitar will receive its premiere in Hamburg in Spring 2027.",
+   "He is part of Bricolage, an Oslo-based artist collective, comprising of fellow collaborators Madara Eleonora Mežale, Damiën Heemskerk, and Harald Jordal. Their debut production <i>are we on other, less concrete shores?</i> premiered at Scenehuset in Oslo in March 2026; an audio-visual concert, centred around the text of Jon Fosse and Jack Burnham, with the music of Anthony Tan, Sean Kiley, Gilberto Agostinho, and Georgina Denham.",
+   "James currently lives and works in Bergen, where he is a PhD artistic research fellow at The Grieg Academy - University of Bergen, supervised by Dániel Péter Biró. His project, <i>Inbetweeness</i>, explores the process of transmodality between visual art and music: a process where there is a transformative movement of information across different sensory channels, for example, from a visual medium (a painting) into a sonic medium (a piece of music).",
+   "He is a founding member of RGMS; a curated international collective of artists focusing on experimental release, who produce 'a wide array of exploratory musics, ranging from lush soundscapes to near barren field recordings, and controlled chaos to meditative canopies.' His work features on both instalments of the collaborative album project <i>MOSS</i>, as well as his own album <i>the memories are not my own, they're borrowed from my past</i>, which was released in January 2021.",
+   "In 2019, James founded Into the Ocean, a recording project showcasing experimental new music, primarily by young/emerging composers, for which he was awarded the Trinity Laban Innovation Award. The debut album, a collaboration with violist Stephen Upshaw titled <i>Into the Ocean: The Viola</i>, was released in October 2020, including a recording of James' piece <i>wandering</i> (2018). This was followed by a release with the experimental improvisation duo Kannukrox, releasing <i>Daste Ma دست ما</i> in July 2022; an improvised album with inspirational roots in Iranian Dastgāh.",
+   "James received his master's degree from the Norwegian Academy of Music (MA), supervised by Henrik Hellstenius and Erlend Hovland, and a bachelor's degree from Trinity Laban Conservatoire of Music and Dance (BMus), studying with Sam Hayden, Paul Newland, Steven Montague and Gwyn Pritchard. Between 2025-26 he also undertook the continuing studies course in Live Electronics: Music Technology for Performers at the Norwegian Academy of Music, under the supervision of Koka Nikoladze.",
+   "He serves on the board of Periferien - nyMusikk Oslo concert series, and is a member of Norsk Komponistforening and nyMusikk Komponistgruppe. He currently self-publishes his own scores, while a selection are available through BabelScores."
+  ],
+  "medium": [
+   "James Layton is a British artist and producer based in Norway. He is interested in the use of minimal and found materials that slowly unfold through patterns, permutations, and repetition. His creative output includes opera, orchestral, choral, and chamber works, alongside works for dance, theatre, multi-media installations, and electronic music created with analogue technology. This work is informed by his interest in visual art, photography, and cinema.",
+   "His work has been performed around Europe by musicians and ensembles such as Oslo-filharmonien (NO), Rei Nakamura (DE), NEKO3 (DK), Cikada (NO), Orkest de Ereprijs (NE), EnsembleSpectrum (SK), Robert Fleitz (FI/US), EMO Ensemble (FI), Stephen Upshaw (US/UK), Ostravská Banda (CZ) and ONO - Ostrava New Orchestra (CZ), and has featured at festivals such as Time of Music (2026), Ung Nordisk Musik (2026/25), Ostrava Days New Music (2025/19), INN:PUST (2025), Ultima Festivalen (2024), Music We'd Like to Hear (2024), Festspillene i Bergen (2024), and NODO/New Opera Days Ostrava (2022).",
+   "In 2026, he represented Norway at the Ung Nordisk Musikk 80th anniversary festival in Copenhagen and was awarded a residency with the Copenhagen-based group NEKO3. This culminated in the creation of the work, <i>the end is in the beginning and yet you go on</i>, a semi-staged theatrical table-top work for two performers, interactive light rig and electronics. Following in the Beckettian tradition, two individuals are found surrounded in a tapestry of mechanical noise and fragmented muzak, punctuated by sharp vintage/retro technologies, echoing the themes of Lost Futures and Hauntology in the writings of Mark Fisher. He also represented Norway at the 2025 edition in Helsinki, where his choral piece <i>veering slowly, losing identity</i> (2023) was performed by EMO ensemble (FI).",
+   "In 2025, James collaborated with the multi-media pianist Rei Nakamura, creating the work <i>having never known the piano</i> for solo piano and sampler; a work that explores Glenn Gould's seminal recordings of the music of Bach. This piece has gone on to be performed at multiple festivals, including at the bottom of the Hlubina mine shaft at the Lower Vítkovice Area in Ostrava (CZ) by the Canadian pianist Jenn Mong.",
+   "James currently lives and works in Bergen, where he is a PhD artistic research fellow at The Grieg Academy - University of Bergen, supervised by Dániel Péter Biró. His project, <i>Inbetweeness</i>, explores the process of transmodality between visual art and music: a process where there is a transformative movement of information across different sensory channels, for example, from a visual medium (a painting) into a sonic medium (a piece of music).",
+   "James received his master's degree from the Norwegian Academy of Music (MA), supervised by Henrik Hellstenius and Erlend Hovland, and a bachelor's degree from Trinity Laban Conservatoire of Music and Dance (BMus), studying with Sam Hayden, Paul Newland, Steven Montague and Gwyn Pritchard. Between 2025-26 he also undertook the continuing studies course in Live Electronics: Music Technology for Performers at the Norwegian Academy of Music, under the supervision of Koka Nikoladze.",
+   "He serves on the board of Periferien - nyMusikk Oslo concert series, and is a member of Norsk Komponistforening and nyMusikk Komponistgruppe. He currently self-publishes his own scores, while a selection are available through BabelScores."
+  ],
+  "short": [
+   "James Layton is a British artist and producer based in Norway. He is interested in the use of minimal and found materials that slowly unfold through patterns, permutations, and repetition. His creative output includes opera, orchestral, choral, and chamber works, alongside works for dance, theatre, multi-media installations, and electronic musics, often created with analogue technology. He currently lives and works in Bergen, where he is a PhD artistic research fellow at The Grieg Academy - University of Bergen"
+  ]
+ },
+ "aboutUpdated": {
+  "long": "November 2026",
+  "medium": "November 2026",
+  "short": "November 2026"
+ },
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=CJn5zAGCRzk",
+   "piece": "the end is in the beginning and yet you go on",
+   "performer": "NEKO3",
+   "concert": "Ung Nordisk Musikk 2026 @ Teaterøen, Copenhagen (DK), 13.08.26"
+  },
+  {
+   "url": "https://vimeo.com/1125630650",
+   "piece": "having never known the piano",
+   "performer": "Rei Nakamura",
+   "concert": "Levinsalen, NMH, Oslo (NO), 31.03.25"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=F2joPa6VqvM",
+   "piece": "honour thy error as a hidden intention",
+   "performer": "EnsembleSpectrum",
+   "concert": "Score Follower / New Dawn Vol. 3 — (forced) Movement, UBU Collection"
+  }  
+ ],
+ "press": [ 
+ {
+  "quote": "James Layton's having never known the piano (2025) was both homage to, and rebellion against, the weight of piano tradition. Notes were drawn out, folded back, repeated through electronic filters like memories one cannot quite grasp. Bach's Goldberg Variations slid in like a ghost from the distant past.",
+  "source": "Seismograf",
+  "author": "Andreo Michaelo Mielczarek",
+  "date": "2025",
+  "work": "having never known the piano",
+  "link": "https://seismograf.org/en/artikel/mikrotoner-i-kulminer"
+ },
+ {
+   "quote": "James Layton built his chamber opera Saudade on music that lacks peaks. Its flow is reminiscent of the flow of past events that memories have sanded down into a somewhat unified fog, in which mostly unclear feelings remain, imbued with a light - but not tragic -sadness.",
+   "source": "Czech Music Quarterly, 3/2022",
+   "author": "Boris Klepal",
+   "date": "2022",
+   "work": "saudade",
+   "link": "https://www.czechmusicquarterly.com/wp-content/uploads/2023/01/CM-2022-3-ED.pdf"
+  },
+  {
+   "quote": "Layton's music does not contain many significant changes or contrasts. The author makes do with more subtle expressions and a more static course. Shorter thematic elements predominate, sometimes giving the structure a fragmentary feel (even in this case, with the precise interpretation of the Ostrava band). However, there are still clearly defined motifs, as evidenced by the fact that many people were humming them as they left the hall. ",
+   "source": "KlasikaPlus.cz",
+   "author": "Lucia Maloveska (translated from Czech with DeepL)",
+   "date": "01.07.2022",
+   "work": "saudade",
+   "link": "https://www.klasikaplus.cz/tri-v-jednom-premierove-jednoaktovky-na-festivalu-nodo/"
+  }  
+ ],
+ "links": {
+  "Cikada": "https://www.cikada.no",
+  "Orkest de Ereprijs": "https://www.ereprijs.nl/en",
+  "Ensemble Ernst": "https://www.ensembleernst.no",
+  "Oslo-filharmonien": "https://www.ofo.no",
+  "Trondheim Symfoniorkest": "https://www.tso.no",
+  "Ostravská banda": "https://www.newmusicostrava.cz/cz/ostravska-banda/",
+  "Ostrava New Orchestra": "https://www.newmusicostrava.cz/cz/ostrava-new-orchestra/",
+  "EnsembleSpectrum": "https://ensemblespectrum.sk",
+  "Robert Fleitz": "https://www.robertfleitz.com",
+  "I Solisti": "https://www.isolisti.be/en",
+  "NEKO3": "https://www.neko3cph.com",
+  "AREPO": "https://www.arepoensemble.com",
+  "Trinity Laban Shapeshifter Orchestra": "https://www.trinitylaban.ac.uk",
+  "Stephen Upshaw": "https://www.stephenupshaw.com",
+  "Rei Nakamura": "https://www.reinakamura.de",
+  "Tomas Laukvik Nannestad": "",
+  "Marco Slaviero": "https://www.arepoensemble.com/marco-slaviero",
+  "Ensemble Lime": "https://www.ensemblelime.com",
+  "EMO Ensemble": "https://emoensemble.com",
+  "Standard Issue": "https://standardissue.uk",
+  "Jenn Mong": "https://bliss-sounds.world/about",
+  "Ragnhild Sannes": "https://www.ragnhildsannes.com",
+  "Laura Madaliso Beer Kumwenda": "",
+  "Damiën Heemskerk": "https://www.damienheemskerk.com",
+  "Ida Cathrin Utvik": "https://idautvik.com/about",
+  "Lyn De Weijer": "",
+  "Petr Kotík": "",
+  "Ferdinand Schwarz": "https://ferdinand-schwarz.com",
+  "Aldubáran": "https://www.aldubaran.com",
+  "Kompass Ensemble": "",
+  "Fira Duo": "",
+  "Visual Music Ensemble": "",
+  "Wolfskin Ensemble": "https://wolfskinensemble.com", 
+  "ABYSS double bass quartet": "https://haakonthelin.com/abyss/abyss-double-bass-quartet"
+ },
+ "works": [
+  {
+   "id": "work-new-work-for-abyss-double-bass-quartet",
+   "year": "2026-27",
+   "title": "new work for ABYSS double bass quartet",
+   "scoring": "double bass quartet and electronics",
+   "cats": [],
+   "detail": [
+    [
+     "first performance",
+     [
+      "more info coming soon"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "progress"
+  },
+  {
+   "id": "work-the-framework-of-a-new-piece-for-guitar",
+   "year": "2026",
+   "title": "the framework of a new piece for guitar",
+   "scoring": "for guitarist and their guitar, plus electronics",
+   "cats": [
+    "solo",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "22.11.26 | *Marco Slaviero* | Samtidsmusikkpub, Kafe Hærverk, Oslo (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "midi keyboards, classical guitar, lights and electronics"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 12'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Marco Slaviero*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-shivering-against-fire",
+   "year": "2026",
+   "title": "shivering against fire",
+   "scoring": "for ensemble and audio cassettes",
+   "cats": [
+    "fiveplus",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "20.11.26 | *Wolfskin Ensemble* | Wolfskin x NMK @ nyMusikk, Platous Gate (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "ensemble and audio cassettes"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 12'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Wolfskin Ensemble*"
+     ]
+    ],
+    [
+     "created with",
+     [
+      "*Jack Burnham*"
+     ]
+    ],
+    [
+     "text by",
+     [
+      "*Jack Burnham*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-the-end-is-in-the-beginning-and-yet-you-go-on",
+   "year": "2026",
+   "title": "the end is in the beginning and yet you go on",
+   "scoring": "two performers and electronics",
+   "cats": [
+    "twotofive",
+    "stage",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "13.08.26 | *NEKO3* | Ung Nordisk Musikk Denmark 2026 @ Teaterøen, Copenhagen (DK)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "percussion, lights and electronics"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 20'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*NEKO3*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://www.youtube.com/watch?v=CJn5zAGCRzk"
+   ],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-sketchbook",
+   "year": "2026",
+   "title": "sketchbook",
+   "scoring": "interactive video and electronics",
+   "cats": [
+    "solo",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "13.06.25 | *James Layton* | Levinsalen, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 13'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-agree-to-proceed",
+   "year": "2025",
+   "title": "agree to proceed",
+   "scoring": "interactive video and electronics",
+   "cats": [
+    "solo",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "12.12.25 | *James Layton* | Notam, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 12'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-i-am-still-alive-on-kawara",
+   "year": "2025",
+   "title": "I AM STILL ALIVE, ON KAWARA",
+   "scoring": "three voices and orchestra",
+   "cats": [
+    "large",
+    "vocal"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "28.05.25 | *Hannah Edmunds, Jonathan Bjørnseth, Einar Stefánsson, Oslo-filharmonien, cond. Patrik Ringborg* | KHIO, Oslo (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "soprano, tenor, baritone and orchestra · 2.2.2.2 — 4.2.3.1 — perc[2] — timp — hp — pno — strings"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 9'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2107016031&color=%234d6f4e&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-having-never-known-the-piano",
+   "year": "2025",
+   "title": "having never known the piano",
+   "scoring": "piano and electronics",
+   "cats": [
+    "solo",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "31.03.25 | *Rei Nakamura* | Levinsalen, NMH, Oslo (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "piano and sampler"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 10'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Rei Nakamura*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "21.08.25 | *Jenn Mong* | Ostrava Days 2025, Ostrava (CZ)",
+      "29.01.26 | *Robert Fleitz* | Helsinki Music Centre, Helsinki (FI)",
+      "05.07.26 | *Robert Fleitz* | Time of Music Festival, Viitasaari (FI)"
+    ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2068430044&color=%234d6f4e&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-listening-until-the-light-forgets-itself",
+   "year": "2025",
+   "title": "listening until the light forgets itself",
+   "scoring": "installation",
+   "cats": [
+    "stage"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "25.02.25 | Levinsalen, NMH, Oslo (NO)"
+     ]
+    ],
+    [
+     "roles",
+     [
+      "co-composer + co-curator"
+     ]
+    ],
+    [
+     "created with",
+     [
+      "Wei Ting Tseng and Maren Sofie Nyland Johanssen"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 25'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-in-nomine",
+   "year": "2024",
+   "title": "in nomine",
+   "scoring": "solo theorbo",
+   "cats": [
+    "solo"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "12.12.24 | *Tomas Laukvik Nannestad* | Scenehuset, Oslo (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "solo theorbo"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 8'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Tomas Laukvik Nannestad*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "05.09.25 | *Tomas Laukvik Nannestad* | INN:PUST 2025, Gjøvik (NO)",
+      "26.03.26 | *Tomas Laukvik Nannestad* | Bomuldsfabriken Kunsthall, Arendal (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2002552407&color=%230d9488&auto_play=false&hide_related=false&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-weav",
+   "year": "2024",
+   "title": "weav",
+   "scoring": "bass flute, bass clarinet and piano",
+   "cats": [
+    "twotofive"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "03.06.24 | *Cikada* | Universitetsaulaen, Bergen (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 7'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Cikada*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "28.10.24 | *Cikada* | Auditoriet, NMH, Oslo (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1944166855&color=%230d9488&auto_play=false&hide_related=false&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-a-difference-of-differences",
+   "year": "2024",
+   "title": "a difference of differences",
+   "scoring": "large ensemble",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "11.04.24 | *Ensemble Lime* | Lindemansalen, NMH (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "2 electric guitars, accordion, percussion, 3 wind/brass instruments [open], violin, viola, cello, double bass"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 25'"
+     ]
+    ],
+    [
+     "commissioned by",
+     [
+      "*Ensemble Lime*"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Tomas Laukvik Nannestad, Marco Slaviero and Ensemble Lime*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1884017375&color=%230d9488&auto_play=false&hide_related=false&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-tilted-form-four-different-ones",
+   "year": "2023",
+   "title": "tilted form — four different ones",
+   "scoring": "large ensemble",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "01.03.24 | *Orkest De Ereprijs* | Gigant, Apeldoorn (NL)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "alto flute, bass flute, clarinet in Bb, soprano saxophone[2](2nd db. baritone sax), horn in F, trumpet in C, trombone[2], tuba, electric guitar, electric bass, percussion, piano"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 4'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Orkest De Ereprijs*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "21.04.24 | *Orkest De Ereprijs* | ACEC, Apeldoorn (NL)",
+      "16.10.24 | *Orkest De Ereprijs* | composer",
+      "19.04.26 | *Orkest De Ereprijs* | Orpheus, Apeldoorn (NL)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1775841723&color=%230d9488&auto_play=false&hide_related=false&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-vertical-seconds",
+   "year": "2023",
+   "title": "vertical seconds",
+   "scoring": "orchestra",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "08.12.23 | *NMH Symphony Orchestra* | Lindemansalen, NMH (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "2.2.2.2 — 4.2.3.1 — perc ×2 — hp — strings"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 5'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Trondheim Symfoniorkest*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "09.12.23 | *NMH Symphony Orchestra* | Lindemansalen, NMH (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1852811955&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-veering-slowly-losing-identity",
+   "year": "2023",
+   "title": "veering slowly, losing identity",
+   "scoring": "choir — 12 mixed voices (SATB)",
+   "cats": [
+    "vocal"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "27.10.23 | *NMH Vokal Ensemble* | Majorstua Kirke, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 8'"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "25.08.25 | *EMO Ensemble* | Ung Nordisk Musikk 2025, Helsinki (FI)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1852815303&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-time-spent",
+   "year": "2023",
+   "title": "time spent",
+   "scoring": "quartet and moving image [2 versions]",
+   "cats": [
+    "twotofive"
+   ],
+   "detail": [
+    [
+     "collaboration with",
+     [
+      "*Lyn De Weijer*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "versions": [
+    {
+     "label": "(a) time spent",
+     "detail": [
+      [
+       "instrumentation",
+       [
+        "flute, clarinet, cello, vibraphone and moving image"
+       ]
+      ],
+      [
+       "duration",
+       [
+        "ca. 13'"
+       ]
+      ],
+      [
+       "for",
+       [
+        "*I Solisti*"
+       ]
+      ],
+      [
+       "first performance",
+       [
+        "27.08.23 | *I Solisti* | De Bijloke, Ghent (BE)"
+       ]
+      ]
+     ],
+     "text": [],
+     "score": "yes"
+    },
+    {
+     "label": "(b) time spent",
+     "detail": [
+      [
+       "instrumentation",
+       [
+        "clarinet, cello, electric guitar, accordion and moving image"
+       ]
+      ],
+      [
+       "duration",
+       [
+        "ca. 13'"
+       ]
+      ],
+      [
+       "for",
+       [
+        "*AREPO*"
+       ]
+      ],
+      [
+       "first performance",
+       [
+        "31.01.26 | *AREPO* | NyMusikk, Oslo (NO)"
+       ]
+      ]
+     ],
+     "text": [],
+     "score": "yes"
+    }
+   ],
+   
+   "status": "done"
+  },
+  {
+   "id": "work-honour-thy-error-as-a-hidden-intention",
+   "year": "2023",
+   "title": "honour thy error as a hidden intention",
+   "scoring": "flute (db. piccolo), clarinet, violin, viola, cello, piano",
+   "cats": [
+    "fiveplus"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "31.05.23 | *EnsembleSpectrum* | Nová Cvernovka, Bratislava (SL)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 12'"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "05.07.24 | *Standard Issue* | Music We'd Like to Hear, London (UK)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://www.youtube.com/embed/F2joPa6VqvM?si=a-XSmctp8J3MrCsj"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-emerging-forms",
+   "year": "2023",
+   "title": "emerging forms",
+   "scoring": "large open ensemble",
+   "cats": [
+    "fiveplus"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "02.05.23 | *Visual Music Ensemble* | Lindemansalen, NMH (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 20'"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "09.05.26 | *Ensemble Ernst* | Moss Kirke, Moss (NO)",
+      "",
+      "10.05.26 | *Ensemble Ernst* | Norges Musikkhøgskole, Oslo (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1883617467&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-rock-a-bye",
+   "year": "2023",
+   "title": "Rock-A-Bye",
+   "scoring": "dance / sound design",
+   "cats": [
+    "stage"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "04.03.23 | Kloden Teater, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 45'"
+     ]
+    ],
+    [
+     "choreography",
+     [
+      "Ida Cathrin Utvik"
+     ]
+    ],
+    [
+     "scenography",
+     [
+      "Lærke Bang Barfod"
+     ]
+    ]
+   ],
+   "text": [
+    "A multi-sensory dance performance for the youngest children (6–18 months) and their caregivers. An abstract universe of strange shapes, crunching sounds, rocking movement and electric guitar tones, set in a sensory landscape of textile stones."
+   ],
+   "media": [],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-after-calder",
+   "year": "2022",
+   "title": "after calder",
+   "scoring": "solo guitar",
+   "cats": [
+    "solo"
+   ],
+   "detail": [
+    [
+     "duration",
+     [
+      "ca. 10'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "Ondrej Veselý"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-saudade",
+   "year": "2021–22",
+   "title": "saudade",
+   "scoring": "opera — soprano, baritone, dancer, chamber orchestra",
+   "cats": [
+    "large",
+    "vocal",
+    "stage"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "28.06.22 | *Ostravská banda, cond. Bruno Ferrandis* | NODO Festival 2022, Ostrava (CZ)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 25'"
+     ]
+    ],
+    [
+     "commissioned by",
+     [
+      "*Petr Kotík*"
+     ]
+    ],
+    [
+     "libretto",
+     [
+      "*Jack Burnham*"
+     ]
+    ],
+    [
+     "performers",
+     [
+      "Markéta Schaffartzik (soprano), Vojtěch Šembera (baritone), Ostravská banda"
+     ]
+    ]
+   ],
+   "text": [
+    "'Found at the intersection between desire and expression, two halves, separated by death — now wind through the years enacting a spectral dance. There is a reckoning with the inexorable persistence of memory, and the inability to break a compulsive and damning cycle of inarticulacy...'"
+   ],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1347629305&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-are-we-on-other-less-concrete-shores",
+   "year": "2021",
+   "title": "are we on other, less concrete shores?",
+   "scoring": "electro-acoustic",
+   "cats": [
+    "electronics"
+   ],
+   "detail": [
+    [
+     "instrumentation",
+     [
+      "e-bowed electric guitar, bowed acoustic guitar, field recordings"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "10'"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "26.03.26 | *Bricolage* | Scenehuset, Oslo (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://bandcamp.com/EmbeddedPlayer/album=412112426/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1527598112/transparent=true/" 
+   ],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-these-memories-are-not-my-own-they-re-borrowed-from-my-past",
+   "year": "2021",
+   "title": "these memories are not my own, they're borrowed from my past",
+   "scoring": "electro-acoustic",
+   "cats": [
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "20.10.22 | *Ferdinand Schwarz and James Layton* | NMH Levinsalen, Oslo (NO)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "piano ×2, electric guitar ×2"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "32'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://bandcamp.com/EmbeddedPlayer/album=1459103530/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" 
+  ],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-i-needed-colour",
+   "year": "2020",
+   "title": "i needed colour",
+   "scoring": "alto flute and violin / solo guitar / solo piano / solo accordion [4 versions]",
+   "cats": [
+    "solo",
+    "twotofive"
+   ],
+   "detail": [],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1309928122&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "versions": [
+    {
+     "label": "(a) alto flute, violin",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 8'"
+       ]
+      ],
+      [
+       "for",
+       [
+        "*Fira Duo*"
+       ]
+      ]
+     ],
+     "text": []
+    },
+    {
+     "label": "(b) guitar",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 8'"
+       ]
+      ]
+     ],
+     "text": []
+    },
+    {
+     "label": "(c) piano",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 8'"
+       ]
+      ]
+     ],
+     "text": []
+    },
+    {
+     "label": "(d) accordion",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 8'"
+       ]
+      ],
+      [
+       "for",
+       [
+        "*Maren Sofie Nyland Johanssen*"
+       ]
+      ],
+      [
+       "first performance",
+       [
+        "05.12.26 | *Maren Sofie Nyland Johanssen* | Avgarde - Jubileumkonsert: ELEGI @ Naturhistorisk Museum, Bergen (NO)"
+       ]
+      ]
+     ],
+     "text": []
+    }
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-jean-you-forgot-to-pay-the-electric-bill",
+   "year": "2020",
+   "title": "jean, you forgot to pay the electric bill!",
+   "scoring": "electro-acoustic",
+   "cats": [
+    "electronics"
+   ],
+   "detail": [
+    [
+     "instrumentation",
+     [
+      "e-bowed zither, lapsteel guitar, acoustic guitar, 4-track cassette recorder"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 12'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://bandcamp.com/EmbeddedPlayer/album=1458733844/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=995273434/transparent=true/"
+  ],
+   "score": "no",
+   "status": "done"
+  },
+  {
+   "id": "work-insekten",
+   "year": "2020",
+   "title": "insekten",
+   "scoring": "violin, vibraphone and piano",
+   "cats": [
+    "twotofive"
+   ],
+   "detail": [
+    [
+     "duration",
+     [
+      "ca. 30''"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Kompass Ensemble*"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1338823375&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-i-love-the-whole-world",
+   "year": "2019",
+   "title": "i love the whole world",
+   "scoring": "any sustaining instrument(s)",
+   "cats": [
+    "fiveplus",
+    "solo"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "19.01.23 | Levinsalen, NMH, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 10'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1433825617&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-focal",
+   "year": "2019",
+   "title": "focal",
+   "scoring": "orchestra",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "08.02.19 | *Trinity Laban Shapeshifter Orchestra, cond. Kwamé Ryan* | Blackheath Halls, London (UK)"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "2.2.2.2 — 2.2.1.0 — perc — tmp — strings"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 8'"
+     ]
+    ],
+    [
+     "commissioned by",
+     [
+      "*Trinity Laban Shapeshifter Orchestra*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "25.08.19 | *ONO/Ostrava New Orchestra, cond. Petr Kotík* | Ostrava Days 2019 (CZ)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A598367625&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-chance-order-change",
+   "year": "2018",
+   "title": "chance, order, change",
+   "scoring": "large ensemble",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "12.04.25 | *Aldubáran* | Nordic Saxophone Festival, Tórshavn, Faroe Islands"
+     ]
+    ],
+    [
+     "instrumentation",
+     [
+      "s.sax, a.sax ×2, t.sax, bar.sax, vln ×2, vla, vc, db, pno"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 11'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A598361901&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-wandering",
+   "year": "2018",
+   "title": "wandering",
+   "scoring": "solo viola / solo cello [2 versions]",
+   "cats": [
+    "solo"
+   ],
+   "detail": [],
+   "text": [],
+   "media": [
+    "https://bandcamp.com/EmbeddedPlayer/album=25571618/size=large/bgcol=f7f4ef/linkcol=0d9488/tracklist=false/artwork=small/track=738725335/transparent=true/"
+   ],
+   "versions": [
+    {
+     "label": "(a) viola",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 6'"
+       ]
+      ],
+      [
+       "first performance",
+       [
+        "18.02.19 | *Stephen Upshaw* | Edouard Malingue Gallery, London (UK)"
+       ]
+      ],
+      [
+       "other performances",
+       [
+        "18.02.20 | *James Layton* | Themselves Online Concert — composer + performer",
+        "06.06.20 | *Stephen Upshaw* | Solem Quartet Online Concert — composer",
+        "10.03.23 | *Laura Madaliso Beer Kumwenda* | Hotboxkjelleren, Oslo (NO) — composer",
+        "14.11.23 | *Stephen Upshaw* | Cambridge University (UK) — composer"
+       ]
+      ]
+     ],
+     "text": []
+    },
+    {
+     "label": "(b) cello",
+     "detail": [
+      [
+       "duration",
+       [
+        "ca. 6'"
+       ]
+      ],
+      [
+       "first performance",
+       [
+        "07.11.25 | *Ragnhild Sannes* | Fana kulturhus, Bergen (NO)"
+       ]
+      ]
+     ],
+     "text": []
+    }
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-slowly-getting-nowhere",
+   "year": "2018",
+   "title": "slowly getting nowhere",
+   "scoring": "solo piano",
+   "cats": [
+    "solo"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "13.10.22 | *Revaz Abramia* | Levinsalen, NMH, Oslo (NO)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 16'"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "27.03.26 | *Damiën Heemskerk* | Levinsalen, NMH, Oslo (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A598365219&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-tectonics",
+   "year": "2018",
+   "title": "tectonics",
+   "scoring": "orchestra",
+   "cats": [
+    "large"
+   ],
+   "detail": [
+    [
+     "instrumentation",
+     [
+      "2.2.2.2 — 2.2.1.0 — perc ×2 — timp — hp — strings"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 5'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A598353660&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-breathless",
+   "year": "2017",
+   "title": "breathless",
+   "scoring": "amplified viola and tape",
+   "cats": [
+    "solo",
+    "electronics"
+   ],
+   "detail": [
+    [
+     "first performance",
+     [
+      "08.06.17 | *Stephen Upshaw* | St Alfege Church, Greenwich (UK)"
+     ]
+    ],
+    [
+     "duration",
+     [
+      "ca. 5'"
+     ]
+    ],
+    [
+     "written for",
+     [
+      "*Stephen Upshaw*"
+     ]
+    ],
+    [
+     "other performances",
+     [
+      "19.09.24 | *Laura Madaliso Beer Kumwenda* | Ultima Festivalen 2024, Oslo (NO)"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A342159508&color=%230d9488&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false"
+   ],
+   "score": "yes",
+   "status": "done"
+  },
+  {
+   "id": "work-afar-fen",
+   "year": "2016",
+   "title": "afar fen",
+   "scoring": "brass quintet",
+   "cats": [
+    "twotofive"
+   ],
+   "detail": [
+    [
+     "duration",
+     [
+      "ca. 3'"
+     ]
+    ]
+   ],
+   "text": [],
+   "media": [],
+   "score": "yes",
+   "status": "done"
+  }
+ ],
+ "albums": [
+  {
+   "src": "https://bandcamp.com/EmbeddedPlayer/album=1864294169/size=large/bgcol=f7f4ef/linkcol=0d9488/minimal=true/track=2668839566/transparent=true/",
+   "title": "New Dawn Vol. 3 — (forced) Movement",
+   "label": "UBU Collection · UBU #6",
+   "track": "honour thy error as a hidden intention (2023)",
+   "performer": "EnsembleSpectrum"
+  },
+  {
+   "src": "https://bandcamp.com/EmbeddedPlayer/album=25571618/size=large/bgcol=f7f4ef/linkcol=0d9488/minimal=true/track=738725335/transparent=true/",
+   "title": "Into the Ocean : The Viola",
+   "label": "Into the Ocean · ITO001",
+   "track": "wandering (2018)",
+   "performer": "Stephen Upshaw"
+  },
+  {
+   "src": "https://bandcamp.com/EmbeddedPlayer/album=412112426/size=large/bgcol=f7f4ef/linkcol=0d9488/minimal=true/track=1527598112/transparent=true/",
+   "title": "MOSS Vol. II",
+   "label": "RGMS · RGMS-012",
+   "track": "are we on other, less concrete shores? (2022)",
+   "performer": ""
+  },
+  {
+   "src": "https://bandcamp.com/EmbeddedPlayer/album=1459103530/size=large/bgcol=f7f4ef/linkcol=0d9488/minimal=true/transparent=true/",
+   "title": "these memories are not my own…",
+   "label": "RGMS · RGMS-08",
+   "track": "these memories are not my own, they're borrowed from my past (2021)",
+   "performer": ""
+  },
+  {
+   "src": "https://bandcamp.com/EmbeddedPlayer/album=1458733844/size=large/bgcol=f7f4ef/linkcol=0d9488/minimal=true/track=995273434/transparent=true/",
+   "title": "MOSS Vol. I",
+   "label": "RGMS · RGMS-04",
+   "track": "jean, you forgot to pay the electric bill! (2021)",
+   "performer": ""
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "05.12.26",
+   "time": "20:00",
+   "concert": "Jubileumskonsert: ELEGI - Avgarde",
+   "work": "<a href=\"#work-i-needed-colour\">i needed colour <i>(d)<\/i><\/a>",
+   "premiere": false,
+   "ensemble": "Maren Sofie Nyland Johanssen",
+   "venue": "Naturhistorisk museum, Bergen (NO) · composer",
+   "link": "https://www.avgarde.no"
+  },
+  {
+    "date": "April 2027",
+    "time": "",
+    "concert": "ABYSS double bass quartet x NMK",
+    "work": "<a href=\"#work-new-work-for-abyss-double-bass-quartet\">new work for ABYSS double bass quartet<\/a>",
+    "premiere": true,
+    "ensemble": "ABYSS double bass quartet",
+    "venue": "venue TBC · composer"
+    },
+  {
+   "date": "Spring 2027",
+   "time": "",
+   "concert": "Concentrated Voices",
+   "work": "<a href=\"#work-after-calder\">after calder<\/a>",
+   "premiere": true,
+   "ensemble": "Ondřej Veselý",
+   "venue": "venue TBC · composer"
+  }
+ ],
+ "past": [
+  {
+   "year": "2026",
+   "entries": [
+    {
+      "date": "23.11.26",
+      "html": "The Grieg Academy Composition Resarch Group @ University of Bergen, Bergen (NO)",
+      "kind": "talk",
+      "links": [
+        {"url": "https://www.researchcatalogue.net/view/1030730/1030731", 
+        "text": "more info"
+        }]
+    },
+    {
+      "date": "22.11.26",
+      "html": "<a href=\"#work-the-framework-of-a-new-piece-for-guitar\">\"the framework of a new piece for guitar\"<\/a> [FP] — <i>Marco Slaviero<\/i> - Samtidsmusikkpub #22 @ Kafe Hærverk, Oslo (NO) | composer"
+    },
+    {
+      "date": "20.11.26",
+      "html": "<a href=\"#work-shivering-against-fire\">\"shivering against fire\"<\/a> [FP] — <i>Wolfskin Ensemble<\/i> @ Wolfskin x NMK - nyMusikk Platous Gate, Oslo (NO) | composer"
+    },
+    {
+      "date": "05.10.26",
+      "html": "Lecture for Master's Composition Forum, w/ Bjørn Kruse @ Norges Musikkhøgskole (NO)",
+      "kind": "talk"
+    },
+    {
+     "date": "13.08.26",
+     "html": "<a href=\"#work-the-end-is-in-the-beginning-and-yet-you-go-on\">\"the end is in the beginning and yet you go on\"<\/a> [FP] — <i>NEKO3<\/i> @ UNM26 - Teaterøen, Copenhagen (DK) | composer"
+    },
+    {
+     "date": "05.07.26",
+     "html": "<a href=\"#work-having-never-known-the-piano\">\"having never known the piano\"<\/a> — <i>Robert Fleitz<\/i> @ Time of Music Festival, Viitasaari (FI) | composer"
+    },
+    {
+     "date": "13.06.26",
+     "html": "<a href=\"#work-sketchbook\">\"sketchbook\"<\/a> [FP] — <i>James Layton<\/i> @ Levinsalen, NMH, Oslo (NO) | composer + performer"
+    },
+    {
+     "date": "25.05.26",
+     "end": "29.05.26",
+     "kind": "residency",
+     "concert": "Ung Nordisk Musikk 2026 w/ NEKO3 Copenhagen (DK) | resident",
+     "venue": ""
+    },
+    {
+     "date": "05.06.26",
+     "html": "<a href=\"#work-having-never-known-the-piano\">\"having never known the piano\"<\/a> — <i>Robert Fleitz<\/i> @ ISCM 16, Helsinki (FI) | composer"
+    },
+    {
+     "date": "10.05.26",
+     "html": "<a href=\"#work-emerging-forms\">\"emerging forms\"<\/a> — <i>Ensemble Ernst<\/i> @ Norges Musikkhøgskole, Oslo (NO) | composer"
+    },
+    {
+     "date": "09.05.26",
+     "html": "<a href=\"#work-emerging-forms\">\"emerging forms\"<\/a> — <i>Ensemble Ernst<\/i> @ Moss Kirke, Moss (NO) | composer"
+    },
+    {
+     "date": "19.04.26",
+     "html": "<a href=\"#work-tilted-form-four-different-ones\">\"tilted form — four different ones\"<\/a> — <i>Orkest de Ereprijs<\/i> @ Orpheus, Apeldoorn (NL) | composer"
+    },
+    {
+     "date": "27.03.26",
+     "html": "<a href=\"#work-slowly-getting-nowhere\">\"slowly getting nowhere <i>(b)</i> \"<\/a> — <i>Damiën Heemskerk<\/i> @ Levinsalen, NMH, Oslo (NO) | composer"
+    },
+    {
+     "date": "26.03.26",
+     "html": "<a href=\"#work-in-nomine\">\"in nomine\"<\/a> — <i>Tomas Laukvik Nannestad<\/i> @ Bomuldsfabriken Kunsthall, Arendal (NO) | composer"
+    },
+    {
+     "date": "26.03.26",
+     "html": "<a href=\"#work-are-we-on-other-less-concrete-shores\">Other Less Concrete Shores<\/a> — Bricolage @ Scenehuset, Oslo (NO) | composer + curator"
+    },
+    {
+     "date": "31.01.26",
+     "html": "<a href=\"#work-time-spent\">\"time spent <i>(b)</i>\"<\/a> — <i>AREPO<\/i> @ NyMusikk, Oslo (NO) | composer"
+    },
+    {
+     "date": "29.01.26",
+     "html": "<a href=\"#work-having-never-known-the-piano\">\"having never known the piano\"<\/a> — <i>Robert Fleitz<\/i> @ Helsinki Music Centre (FI) | composer"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "entries": [
+    {
+     "date": "12.12.25",
+     "html": "<a href=\"#work-agree-to-proceed\">\"agree to proceed\"<\/a> [FP] — James Layton @ Notam, Oslo (NO) | composer + performer"
+    },
+    {
+     "date": "07.11.25",
+     "html": "<a href=\"#work-wandering\">\"wandering <i>(b)</i>\"<\/a> — <i>Ragnhild Sannes<\/i> @ Fana kulturhus, Bergen (NO) | composer"
+    },
+    {
+     "date": "05.09.25",
+     "html": "<a href=\"#work-in-nomine\">\"in nomine\"<\/a> — <i>Tomas Laukvik Nannestad<\/i> @ INN:PUST 2025, Gjøvik (NO) | composer"
+    },
+    {
+     "date": "25.08.25",
+     "html": "<a href=\"#work-veering-slowly-losing-identity\">\"veering slowly, losing identity\"<\/a> — <i>EMO Ensemble<\/i> @ Ung Nordisk Musikk 2025, Helsinki (FI) | composer"
+    },
+    {
+     "date": "21.08.25",
+     "html": "<a href=\"#work-having-never-known-the-piano\">\"having never known the piano\"<\/a> — <i>Jenn Mong<\/i> @ Ostrava Days 2025 (CZ) | composer"
+    },
+    {
+      "date": "14.08.25",
+      "kind":"residency",
+      "end": "24.08.25",
+      "concert": "Ostrava Days 2025 (CZ) | resident"
+    },
+    {
+      "date": "05.07.25",
+      "kind":"residency",
+      "end": "19.07.25",
+      "concert": "Barcelona Art Summer School (ES)| resident"
+    },
+    {
+     "date": "28.05.25",
+     "html": "<a href=\"#work-i-am-still-alive-on-kawara\">\"I AM STILL ALIVE, ON KAWARA\"<\/a> [FP] — <i>Oslo-filharmonien<\/i> @ KHIO, Oslo (NO) | composer"
+    },
+    {
+     "date": "31.03.25",
+     "html": "<a href=\"#work-having-never-known-the-piano\">\"having never known the piano\"<\/a> [FP] — <i>Rei Nakamura<\/i> @ Levinsalen, NMH, Oslo (NO) | composer"
+    },
+    {
+     "date": "25.02.25",
+     "html": "<a href=\"#work-listening-until-the-light-forgets-itself\">\"listening until the light forgets itself\"<\/a> [FP] @ Levinsalen, NMH, Oslo (NO) | composer + performer + curator"
+    },
+    {
+     "date": "08.02.25",
+     "html": "Keysers Gate Intimate Sessions, Oslo (NO) | composer + co-curator"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "entries": [
+    {
+     "date": "11.12.24",
+     "html": "<a href=\"#work-in-nomine\">\"in nomine\"<\/a> [FP] — <i>Tomas Laukvik Nannestad<\/i> @ Scenehuset, Oslo (NO) | composer"
+    },
+    {
+     "date": "28.10.24",
+     "html": "<a href=\"#work-weav\">\"weav\"<\/a> — <i>Cikada<\/i> @ Auditoriet, NMH (NO) | composer"
+    },
+    {
+     "date": "16.10.24",
+     "html": "<a href=\"#work-tilted-form-four-different-ones\">\"tilted form — four different ones\"<\/a> — <i>Orkest De Ereprijs<\/i> @ | composer"
+    },
+    {
+     "date": "19.09.24",
+     "html": "<a href=\"#work-breathless\">\"breathless\"<\/a> — <i>Laura Madaliso Beer Kumwenda<\/i> @ Ultima Festivalen, Oslo (NO) | composer"
+    },
+    {
+     "date": "05.07.24",
+     "html": "<a href=\"#work-honour-thy-error-as-a-hidden-intention\">\"honour thy error as a hidden intention\"<\/a> — <i>Standard Issue<\/i> @ Music We'd Like to Hear, London (UK) | composer"
+    },
+    {
+     "date": "03.06.24",
+     "html": "<a href=\"#work-weav\">\"weav\"<\/a> [FP] — <i>Cikada<\/i> @ Festspillene i Bergen, Universitetsaulaen, Bergen (NO) | composer"
+    },
+    {
+     "date": "03.06.24",
+     "html": "In Nono’s Footsteps: International Symposium@ The Grieg Academy, Bergen (NO) ",
+     "kind": "talk"
+    },
+    {
+     "date": "21.04.24",
+     "html": "<a href=\"#work-tilted-form-four-different-ones\">\"tilted form — four different ones\"<\/a> — <i>Orkest De Ereprijs<\/i> @ ACEC, Apeldoorn (NL) | composer"
+    },
+    {
+     "date": "20.04.24",
+     "html": "Listening: Resonating @ Levinsalen, NMH (NO) | performer"
+    },
+    {
+     "date": "11.04.24",
+     "html": "<a href=\"#work-a-difference-of-differences\">\"a difference of differences\"<\/a> [FP] — <i>Ensemble Lime<\/i> @ Lindemansalen, NMH (NO) | composer"
+    },
+    {
+     "date": "01.03.24",
+     "html": "<a href=\"#work-tilted-form-four-different-ones\">\"tilted form — four different ones\"<\/a> [FP] — <i>Orkest De Ereprijs<\/i> @ Gigant, Apeldoorn (NL) | composer"
+    },
+    {
+      "date": "26.02.24",
+      "kind":"residency",
+      "end": "01.03.24",
+      "concert": "Young Composers Meeting w/ Orkest De Ereprijs (NL) | resident"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "entries": [
+    {
+     "date": "09.12.23",
+     "html": "<a href=\"#work-vertical-seconds\">\"vertical seconds\"<\/a> — <i>NMH Symphony Orchestra<\/i> @ Lindemansalen, NMH, Oslo (NO) | composer"
+    },
+    {
+     "date": "08.12.23",
+     "html": "<a href=\"#work-vertical-seconds\">\"vertical seconds\"<\/a> [FP] — <i>NMH Symphony Orchestra<\/i> @ Lindemansalen, NMH, Oslo (NO) | composer"
+    },
+    {
+     "date": "03.12.23",
+     "html": "Nurmi, Schwarz, Rubli and Layton — Samtidsmusikkpub @ Kafé Hærverk, Oslo (NO) | composer + performer"
+    },
+    {
+     "date": "14.11.23",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a> — <i>Stephen Upshaw<\/i> @ Cambridge University (UK) | composer"
+    },
+    {
+     "date": "11.11.23",
+     "html": "<a href=\"#work-rock-a-bye\">Rock-A-Bye<\/a> — <i>Ida Cathrin Utvik<\/i> @ Festiviteten, Haugesund (NO) | composer"
+    },
+    {
+     "date": "27.10.23",
+     "html": "<a href=\"#work-veering-slowly-losing-identity\">\"veering slowly, losing identity\"<\/a> [FP] — <i>NMH Vokalensemble<\/i> @ Majorstua Kirke, Oslo (NO) | composer"
+    },
+    {
+     "date": "27.08.23",
+     "html": "<a href=\"#work-time-spent\">\"time spent <i>(a)</i>\"<\/a> — <i>i Solisti<\/i> @ De Bijloke Ghent (BE) | composer"
+    },
+    {
+      "date": "23.08.23",
+      "kind":"residency",
+      "end": "27.08.23",
+      "concert": "Composers Lab w/ I Solisti (BE) | resident"
+    },
+    {
+      "date": "29.06.23",
+      "kind":"release",
+      "concert": "",
+      "work": "<a href=\"#work-honour-thy-error-as-a-hidden-intention\">honour thy error as a hidden intention<\/a>",
+      "ensemble": "New Dawn Vol. 3 – (forced) Movement · EnsembleSpectrum · UBU Collection · UBU #6",
+      "venue": "",
+      "link": "https://ubucollection.bandcamp.com/album/new-dawn-vol-3-forced-movement"
+    },
+    {
+     "date": "31.05.23",
+     "html": "<a href=\"#work-honour-thy-error-as-a-hidden-intention\">\"honour thy error as a hidden intention\"<\/a> [FP] — <i>EnsembleSpectrum<\/i> @ Nová Cvernovka, Bratislava (SL) | composer"
+    },
+    {
+     "date": "05.05.23",
+     "html": "Gradient Ensemble, Music by Ferdinand Schwarz @ Majorstua Kirke, Oslo (NO) | performer"
+    },
+    {
+     "date": "02.05.23",
+     "html": "<a href=\"#work-emerging-forms\">\"emerging forms\"<\/a> [FP] + <a href=\"#work-are-we-on-other-less-concrete-shores\">\"are we on other, less concrete shores\"<\/a> — collaboration with Ferdinand Schwarz @ Lindemansalen, NMH, Oslo (NO) | composer + performer + co-curator"
+    },
+    {
+     "date": "12.04.23",
+     "html": "Divided in II, VeleUM, Music by Urban Megušar | performer"
+    },
+    {
+     "date": "10.03.23",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a> — <i>Laura Madaliso Beer Kumwenda<\/i> @ Hotboxkjelleren, Oslo (NO) | composer"
+    },
+    {
+     "date": "05.03.23",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a>, <a href=\"#work-slowly-getting-nowhere\">\"slowly getting nowhere\"<\/a>, <a href=\"#work-i-needed-colour\">\"i needed colour\"<\/a> and <a href=\"#work-i-love-the-whole-world\">\"i love the whole world\"<\/a> @ NMH, Levinsalen, Oslo (NO) | composer + performer + co-curator"
+    },
+    {
+     "date": "04.03.23",
+     "html": "<a href=\"#work-rock-a-bye\">\"Rock-A-Bye\"<\/a> [FP] — <i>Ida Cathrin Utvik<\/i> @ Kloden, Oslo (NO) | composer"
+    },
+    {
+     "date": "09.02.23",
+     "html": "Metal Reeds — The Rhythms of Harmony, Music by Ferdinand Schwarz @ Majorstuen Kirke, Oslo (NO) | performer"
+    },
+    {
+     "date": "19.01.23",
+     "html": "<a href=\"#work-i-love-the-whole-world\">\"i love the whole world\"<\/a> [FP] — <i>Nurmi, Schwarz, Rubli and Layton<\/i> @ NMH Levinsalen, Oslo (NO) | composer + performer"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "entries": [
+    {
+     "date": "20.10.22",
+     "html": "\"these memories are not my own, they're borrowed from my past\" [FP] — <i>Ferdinand Schwarz and James Layton<\/i> @ NMH Levinsalen, Oslo (NO) | composer + performer + curator"
+    },
+    {
+     "date": "13.10.22",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a>, <a href=\"#work-slowly-getting-nowhere\">\"slowly getting nowhere\"<\/a> [FP], <a href=\"#work-i-needed-colour\">\"i needed colour\"<\/a> [FP] @ NMH Levinsalen (NO) | composer"
+    },
+    {
+     "date": "28.06.22",
+     "html": "<a href=\"#work-saudade\">\"saudade\"<\/a> [FP] — <i>Ostravská banda, cond. Bruno Ferrandis<\/i> @ NODO Festival 2022, Ostrava (CZ) | composer"
+    },
+    {
+      "date": "17.01.22",
+      "kind":"release",
+      "concert": "",
+      "work": "<a href=\"#work-are-we-on-other-less-concrete-shores\">are we on other, less concrete shores?<\/a>",
+      "ensemble": "MOSS #17 · Meditation Objects, Supplements, and Sequences (MOSS) Vol. II · RGMS-012",
+      "venue": "",
+      "link": "https://rgms.bandcamp.com/album/meditation-objects-supplements-and-sequences-moss-vol-ii"
+    }
+   ]
+  },
+  {
+    "year": "2020-2021",
+    "entries": [
+    {
+      "date": "22.01.21",
+      "kind":"release",
+      "concert": "",
+      "work": "<a href=\"#work-these-memories-are-not-my-own-they-re-borrowed-from-my-past\">these memories are not my own, they're borrowed from my past<\/a>",
+      "ensemble": "RGMS · RGMS-008",
+      "venue": "",
+      "link": "https://rgms.bandcamp.com/album/these-memories-are-not-my-own-theyre-borrowed-from-my-past"
+    },
+    {
+      "date": "17.11.20",
+      "kind":"release",
+      "concert": "",
+      "work": "<a href=\"#work-jean-you-forgot-to-pay-the-electric-bill\">jean, you forgot to pay the electric bill!<\/a>",
+      "ensemble": "MOSS #8 · Meditation Objects, Supplements, and Sequences (MOSS) Vol. I · RGMS-004",
+      "venue": "",
+      "link": "https://rgms.bandcamp.com/album/meditation-objects-supplements-and-sequences-moss-vol-i"
+    },
+    {
+      "date": "03.10.20",
+      "kind":"release",
+      "concert": "",
+      "work": "<a href=\"#work-wandering\">wandering<\/a>",
+      "ensemble": "Into the Ocean: The Viola · w/ Stephen Upshaw · Into the Ocean Series · ITO001",
+      "venue": "",
+      "link": "https://intotheoceanseries.bandcamp.com/album/into-the-ocean-the-viola"
+    },
+    {
+     "date": "06.06.20",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a> — <i>Stephen Upshaw<\/i> @ Solem Quartet Online Concert | composer"
+    },
+    {
+     "date": "18.05.20",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a> — <i>James Layton<\/i> @ Themselves Online Concert | composer + performer"
+    },
+    {
+     "date": "18.02.20",
+     "html": "<a href=\"#work-wandering\">\"wandering\"<\/a> [FP] — <i>Stephen Upshaw<\/i> @ Edouard Malingue Gallery, London (UK) | composer"
+    }
+   ]
+  },
+  {
+   "year": "2019–2017",
+   "entries": [
+    {
+     "date": "25.08.19",
+     "html": "<a href=\"#work-focal\">\"focal\"<\/a> — <i>ONO/Ostrava New Orchestra<\/i> @ Ostrava Days 2019 (CZ) | composer"
+    },
+    {
+      "date": "14.08.19",
+      "kind":"residency",
+      "end": "31.08.19",
+      "concert": "Ostrava Days 2019 (CZ) | resident"
+    },
+    {
+     "date": "08.02.19",
+     "html": "<a href=\"#work-focal\">\"focal\"<\/a> [FP] — <i>Trinity Laban Shapeshifter Orchestra<\/i> @ Blackheath Halls, London (UK) | composer"
+    },
+    {
+     "date": "08.06.17",
+     "html": "<a href=\"#work-breathless\">\"breathless\"<\/a> [FP] — <i>Stephen Upshaw<\/i> @ St Alfege Church, Greenwich (UK) | composer"
+    }
+   ]
+  }
+ ],
+ "cv": {
+  "pdf": "",
+  "sections": [
+   {
+    "title": "Education",
+    "entries": [
+     {
+      "date": "2026-30",
+      "text": "PhD artistic research fellow in Composition, supervised by Dániel Péter Biró",
+      "note": "The Grieg Academy, KMD - University of Bergen"
+     },
+     {
+      "date": "2025–26",
+      "text": "Live Electronics — Music Technology for Performers, with Koka Nikoladze",
+      "note": "Norges Musikkhøgskole, Oslo"
+     },
+     {
+      "date": "2022–25",
+      "text": "MA in Music Composition, with Henrik Hellstenius and Erlend Hovland",
+      "note": "Norges Musikkhøgskole, Oslo"
+     },
+     {
+      "date": "2015–19",
+      "text": "BMus in Music Composition, with Sam Hayden, Paul Newland, Stephen Montague and Gwyn Pritchard",
+      "note": "Trinity Laban Conservatoire of Music and Dance, London"
+     }
+    ]
+   },
+    {
+      "title": "Work experience",
+        "entries": [
+        {
+          "date": "2026 -",
+          "text": "University of Bergen - KMD, Ph.D. in Artistic Research",
+          "note": ""
+        },
+        {
+          "date": "2025 -",
+          "text": "Periferien – nyMusikk Oslo – Board member",
+          "note": ""
+        },
+        {
+          "date": "2024",
+          "text": "Composer's assistant, Altersea Opera",
+          "note": "Nordic Pavilion, Venice Biennale"
+        },
+        {
+          "date": "since 2015",
+          "text": "Freelance composer",
+          "note": ""
+        }
+        ]
+    },
+   {
+   "title": "Education and Teaching",
+   "entries": [
+    {"date": "2026–", "text": "Supervisor, BA & MA students", "note": "The Grieg Academy, KMD - University of Bergen"},
+    {"date": "2020–22", "text": "Music teacher", "note": "Guitar Teacher Bushey (UK)"},
+    {"date": "2014–22", "text": "Private music educator", "note": "Layton Music (UK)"},
+    {"date": "2013–14", "text": "Music teacher", "note": "Warren Music (UK)"}
+   ]
+  },
+  {
+   "title": "Selected concerts and music festivals",
+   "entries": [
+    {"date": "2026", "text": "premiere of *the end is in the beginning and yet you go on*, NEKO3", "note": "Ung Nordisk Musikk Denmark"},
+    {"date": "2026", "text": "*having never known the piano*, Robert Fleitz", "note": "Time of Music Festival (FI)"},
+    {"date": "2025", "text": "*in nomine*, Tomas Laukvik Nannestad", "note": "INN:PUST (NO)"},
+    {"date": "2025", "text": "*veering slowly, losing identity*, EMO Ensemble", "note": "Ung Nordisk Musikk Finland"},
+    {"date": "2025", "text": "*I AM STILL ALIVE, ON KAWARA*, Oslo-filharmonien"},
+    {"date": "2025", "text": "*chance, order, change*, Aldubáran", "note": "Nordic Saxophone Festival"},
+    {"date": "2025", "text": "*having never known the piano*, Jenn Mong", "note": "Ostrava Days"},
+    {"date": "2024", "text": "*breathless*, Laura Madiliso Beer Kumwenda", "note": "Ultima Festivalen"},
+    {"date": "2024", "text": "*honour thy error as a hidden intention*, Standard Issue", "note": "Music We’d Like to Hear"},
+    {"date": "2022", "text": "premiere of *saudade*, Ostravská banda, cond. Bruno Ferrandis", "note": "New Opera Days Ostrava"},
+    {"date": "2019", "text": "*focal*, Ostrava New Orchestra, cond. Petr Kotík", "note": "Ostrava Days"}
+   ]
+  },
+  {
+   "title": "Selected commissions",
+   "entries": [
+    {"date": "2026", "text": "new work for doublebass quartet", "note": "ABYSS double bass quartet"},
+    {"date": "2024", "text": "*in nomine*, for solo theorbo", "note": "Tomas Laukvik Nannestad"},
+    {"date": "2024", "text": "*a difference of differences* for ensemble", "note": "Ensemble Lime"},
+    {"date": "2022", "text": "*after calder*, for solo guitar", "note": "Ondřej Veselý"},
+    {"date": "2021", "text": "*saudade*, opera for New Opera Days Festival 2022", "note": "Petr Kotík"},
+    {"date": "2019", "text": "*focal*, for orchestra", "note": "Trinity Laban Shapeshifter Orchestra"}
+   ]
+  },
+  {
+   "title": "Residencies and labs",
+   "entries": [
+    {"date": "2026", "text": "Ung Nordisk Musikk Denmark, with NEKO3", "note": "DK"},
+    {"date": "2025", "text": "Ostrava Days", "note": "CZ"},
+    {"date": "2025", "text": "BASS — Barcelona Arts Summer School", "note": "ES"},
+    {"date": "2024", "text": "Young Composers Meeting, with Orkest de Ereprijs", "note": "NL"},
+    {"date": "2023", "text": "I Solisti Composers Lab", "note": "BE"},
+    {"date": "2022", "text": "New Opera Days Ostrava", "note": "CZ"},
+    {"date": "2019", "text": "Ostrava Days", "note": "CZ"}
+   ]
+  },
+  {
+   "title": "Releases",
+   "entries": [
+    {"date": "2023", "text": "*honour thy error as a hidden intention*, Ensemble Spectrum", "note": "New Dawn Vol. 3 – (forced) Movement, UBU Collection, UBU #6"},
+    {"date": "2021", "text": "*are we on other, less concrete shores?*", "note": "MOSS #17, Meditation Objects, Supplements, and Sequences (MOSS) Vol. II, RGMS-012"},
+    {"date": "2021", "text": "*these memories are not my own, they're borrowed from my past*, album", "note": "RGMS-008"},
+    {"date": "2020", "text": "*jean, you forgot to pay the electric bill!*", "note": "MOSS #8, Meditation Objects, Supplements, and Sequences (MOSS) Vol. I, RGMS-004"},
+    {"date": "2020", "text": "*wandering*, with Stephen Upshaw", "note": "Into the Ocean: The Viola, Into the Ocean Series, ITO001"}
+   ]
+  },
+  {
+   "title": "Writing",
+   "entries": [
+    {"date": "2025", "text": "The Seeing Ear, The Hearing Eye", "note": "Master's thesis"}
+   ]
+  },
+  {
+   "title": "Curation and organisation",
+   "entries": [
+    {"date": "2026", "text": "Bricolage — *are we on other, less concrete shores?*", "note": "Scenehuset, Oslo"},
+    {"date": "2020", "text": "Into the Ocean, w/ Stephen Upshaw", "note": "online concert"},
+    {"date": "2020", "text": "Into the Ocean: The Viola", "note": "album recording"}
+   ]
+  },
+  {
+   "title": "Other",
+   "entries": [
+    {"date": "2025", "text": "Member, Norsk Komponistforening"},
+    {"date": "2025", "text": "Member, nyMusikk Komponistgruppe"}
+   ]
+  }
+ ]
+},
+ "covers": {
+  "soundcloud:2107016031": "https://i1.sndcdn.com/artworks-VNqly7ucLV7bjt3H-cuhQ8Q-t500x500.jpg",
+  "soundcloud:2068430044": "https://i1.sndcdn.com/artworks-mFjP2wNEwtdpivXH-VODHaA-t500x500.jpg",
+  "soundcloud:2002552407": "https://i1.sndcdn.com/artworks-lCIh48sxgMrxZb6o-4H0Vrg-t500x500.jpg",
+  "soundcloud:1944166855": "https://i1.sndcdn.com/artworks-34Urjbn3yRzqV0Uh-fkKi8w-t500x500.jpg",
+  "soundcloud:1775841723": "https://i1.sndcdn.com/artworks-Fte7oiXtvQtxMvFV-i1PR6Q-t500x500.jpg",
+  "soundcloud:1852811955": "https://i1.sndcdn.com/artworks-TGHitoEUcYLLdvQP-2saYNw-t500x500.jpg",
+  "soundcloud:1852815303": "https://i1.sndcdn.com/artworks-XSW8sh6p7AWP0YbM-ND6B6Q-t500x500.jpg",
+  "soundcloud:1883617467": "https://i1.sndcdn.com/artworks-RYYiAMIm58L0p2iS-gDFNNQ-t500x500.jpg",
+  "soundcloud:1347629305": "https://i1.sndcdn.com/artworks-OgNCJZy40JGQTlpv-ZricMA-t500x500.jpg",
+  "soundcloud:1309928122": "https://i1.sndcdn.com/artworks-91fgIuRzBXep3bNZ-ssKrZQ-t500x500.jpg",
+  "soundcloud:1338823375": "https://i1.sndcdn.com/artworks-BPBeFXcthxyiWZjI-OdAaIw-t500x500.jpg",
+  "soundcloud:1433825617": "https://i1.sndcdn.com/artworks-hshw6YEICS81Y5rR-1vBSzQ-t500x500.jpg",
+  "soundcloud:598367625": "https://i1.sndcdn.com/artworks-000512560095-578cct-t500x500.jpg",
+  "soundcloud:598361901": "https://i1.sndcdn.com/artworks-000512554590-twdxn0-t500x500.jpg",
+  "soundcloud:598365219": "https://i1.sndcdn.com/artworks-000512557455-rgf5m2-t500x500.jpg",
+  "soundcloud:598353660": "https://i1.sndcdn.com/artworks-000512546652-vocq4h-t500x500.jpg",
+  "soundcloud:342159508": "https://i1.sndcdn.com/artworks-000242440784-mq56lm-t500x500.jpg",
+  "soundcloud:playlist:1884017375": "https://i1.sndcdn.com/artworks-9oNlLZixL9nziePp-Qc9PBg-t500x500.jpg",
+  "spotify:6gHqMvpbd68bx1dklYo33a": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a19b5d0d9dbac76e9680d99e",
+  "spotify:78zHO9qcFdIsF4tPFSDQRU": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0204e895fb3fcbb3b581d71b31",
+  "spotify:6FCz2XdiIO3uSJ48x0N74k": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0265b658c9eb7885fedeb5842c",
+  "bandcamp:1864294169": "https://f4.bcbits.com/img/a0903985194_5.jpg",
+  "bandcamp:25571618": "https://f4.bcbits.com/img/a1372727921_5.jpg",
+  "bandcamp:412112426": "https://f4.bcbits.com/img/a2323515008_5.jpg",
+  "bandcamp:1459103530": "https://f4.bcbits.com/img/a3325966000_5.jpg",
+  "bandcamp:1458733844": "https://f4.bcbits.com/img/a3707697675_5.jpg"
+ }
+}
