@@ -248,3 +248,12 @@ footer.flash .email{color:var(--stamp)}
   .cv-group{grid-template-columns:minmax(0,1fr)}
   .cv-list li{grid-template-columns:5.5rem minmax(0,1fr)}
 }
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:600px){
+  html{font-size:14.5px}
+  .hero h1{font-size:clamp(2.6rem,13vw,3.4rem)}
+  .sec-head h2{font-size:1.75rem}
+  header.top .wrap{padding-block:.6rem;gap:.3rem 1rem}
+  nav a{padding:.1rem .5rem;letter-spacing:.06em}
+}
